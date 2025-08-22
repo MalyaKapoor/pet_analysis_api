@@ -121,7 +121,6 @@ pet-breed-analysis/
 ├── .env             # API key config
 └── README.md        # This file
 
-👨‍💻 Author
+👨‍💻 
 Assignment: Pet Breed and Disease Analysis API
 
-Submission Due: 22-08-2025
